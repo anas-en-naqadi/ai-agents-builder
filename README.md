@@ -49,7 +49,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/anas-en-naqadi/Ai-Agents-Builder.git
+   git clone https://github.com/anas-en-naqadi/ai-agents-builder.git
    cd Ai-Agents-Builder
    ```
 
@@ -323,7 +323,7 @@ If you encounter any issues or have questions:
 
 1. Check the [documentation](docs/) in the `docs/` folder
 2. Review [GITHUB_SETUP.md](GITHUB_SETUP.md) for setup instructions
-3. Search existing [Issues](https://github.com/anas-en-naqadi/Ai-Agents-Builder/issues)
+3. Search existing [Issues](https://github.com/anas-en-naqadi/ai-agents-builder/issues)
 4. Create a new issue with detailed information
 
 ## 📖 Documentation
